@@ -1,21 +1,19 @@
-import type { Metadata } from 'next'
-import './globals.css'
+import type { Metadata } from 'next';
+import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Gatsby | Risk Translation & Hedging Platform',
-  description: 'Transform prediction market insights into portfolio protection',
-}
+  title: 'Gatsby | Parametric Insurance Platform',
+  description: 'Transparent, market-priced business insurance through prediction markets',
+};
 
 export default function RootLayout({
   children,
-}: {
-  children: React.ReactNode
-}) {
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html lang="en">
-      <body className="bg-gatsby-bg-primary min-h-screen antialiased">
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
-  )
+  );
 }

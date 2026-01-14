@@ -1,44 +1,40 @@
 'use client';
 
-import { Activity } from 'lucide-react';
+import { Building2 } from 'lucide-react';
 
-export default function Header() {
+interface Props {
+  businessName: string;
+}
+
+export default function Header({ businessName }: Props) {
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-zinc-950/90 backdrop-blur border-b border-zinc-800">
-      <div className="max-w-[1800px] mx-auto px-6 h-14 flex items-center justify-between">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-zinc-950 border-b border-zinc-800">
+      <div className="max-w-[1800px] mx-auto px-6 h-12 flex items-center justify-between">
         {/* Logo */}
-        <div className="flex items-center gap-2">
-          <span className="font-mono text-lg font-medium tracking-tight">
+        <div className="flex items-center gap-3">
+          <span className="font-mono text-sm font-medium tracking-tight text-zinc-100">
             gatsby
           </span>
-          <span className="text-zinc-600 text-xs">
-            risk layer
+          <span className="text-zinc-700 text-[10px] uppercase tracking-wider">
+            parametric insurance
           </span>
         </div>
 
         {/* Center - Market Status */}
-        <div className="hidden md:flex items-center gap-6 text-xs font-mono text-zinc-500">
+        <div className="hidden md:flex items-center gap-6 text-[10px] font-mono text-zinc-600">
           <div className="flex items-center gap-2">
-            <span>SPX</span>
-            <span className="text-zinc-300">5,847.23</span>
-            <span className="text-green-500">+0.42%</span>
+            <span className="w-1 h-1 rounded-full bg-zinc-500" />
+            <span>Markets Live</span>
           </div>
           <div className="flex items-center gap-2">
-            <span>NDQ</span>
-            <span className="text-zinc-300">20,532.18</span>
-            <span className="text-green-500">+0.58%</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <span>RUT</span>
-            <span className="text-zinc-300">2,287.45</span>
-            <span className="text-red-500">-0.21%</span>
+            <span>Updated 2m ago</span>
           </div>
         </div>
 
-        {/* Right - User */}
-        <div className="flex items-center gap-2 text-sm text-zinc-400">
-          <Activity className="w-4 h-4" />
-          <span>Alex Michael</span>
+        {/* Right - Business */}
+        <div className="flex items-center gap-2 text-xs text-zinc-500">
+          <Building2 className="w-3.5 h-3.5" />
+          <span>{businessName}</span>
         </div>
       </div>
     </header>

@@ -1,26 +1,41 @@
-# Gatsby
+# Gatsby - Parametric Insurance Platform
 
-**Risk Translation Layer for Portfolio Hedging via Prediction Markets**
+A B2B parametric insurance marketplace that enables businesses to hedge operational risks through prediction markets, replacing opaque traditional insurance with transparent, market-priced protection.
 
-Gatsby is a platform that connects your financial exposures to prediction markets, enabling you to monitor and hedge against real-world events that could impact your portfolio.
+## Overview
 
-![Next.js](https://img.shields.io/badge/Next.js-14-black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.4-blue)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38bdf8)
+Gatsby transforms business risk management by offering parametric contracts that settle on objective, verifiable events:
 
-## Features
-
-- **Portfolio Risk Analysis** - Monitor your stock and bond holdings with real-time exposure scoring
-- **Situation Clustering** - Prediction markets grouped into relevant "situations" (Fed Policy, Tech Regulation, Geopolitics, etc.)
-- **Impact Markets** - Conditional futures showing how index prices move based on event outcomes
-- **Life Asset Tracking** - Separate monitoring for real estate, crypto, education, and health exposures
-- **Hedge Control** - Interactive slider to adjust protection/leverage with live variance visualization
-- **Optimal Insurance** - One-click optimal hedge calculation based on your exposure profile
-- **Insurance Bundle** - Recommended hedge positions with historical performance comparison
+- **Transparent Pricing**: Market-determined premiums update in real-time
+- **Instant Settlement**: Contracts settle automatically when triggering events occur
+- **Tradeable**: Businesses can exit positions when exposures change
+- **Customizable**: Bundle multiple contracts to create bespoke coverage
+- **No Claims Process**: Objective event resolution eliminates disputes
 
 ## Demo
 
-This is an MVP demo showcasing the platform with synthetic data for investor Alex Michael (~$320K net worth).
+The MVP showcases a Miami Beach hotel chain (Beachfront Properties LLC) hedging various business risks:
+
+- **Hurricane Risk**: Property damage and business interruption
+- **Tourism Demand**: Consumer confidence and travel patterns
+- **Labor Market**: Minimum wage and employment conditions
+- **Interest Rates**: Financing costs and consumer behavior
+
+## Features
+
+- **Risk Dashboard**: Visual map of business exposures across categories
+- **Situation Monitoring**: Relevant prediction markets clustered by business impact
+- **Impact Analysis**: AI-generated explanations of how events affect specific operations
+- **Hedge Builder**: Construct customized parametric insurance bundles
+- **Portfolio Management**: Track active hedges with real-time P&L
+
+## Tech Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Charts**: Recharts
+- **Icons**: Lucide React
 
 ## Getting Started
 
@@ -32,35 +47,28 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3001](http://localhost:3001) in your browser.
-
-## Tech Stack
-
-- **Framework**: Next.js 14 (App Router)
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **Charts**: Recharts
-- **Icons**: Lucide React
+Open [http://localhost:3001](http://localhost:3001) to view the platform.
 
 ## Project Structure
 
 ```
-├── app/                  # Next.js app router
-│   ├── page.tsx         # Main dashboard
-│   ├── layout.tsx       # Root layout
-│   └── globals.css      # Global styles
-├── components/          # React components
-│   ├── Header.tsx
-│   ├── PortfolioSidebar.tsx
-│   ├── SituationCard.tsx
-│   ├── HedgingPanel.tsx
-│   ├── InsuranceBundle.tsx
-│   └── ...
-├── lib/                 # Utilities & data
-│   ├── mockData.ts      # Synthetic portfolio & market data
-│   └── calculations.ts  # Financial calculations
-└── types/               # TypeScript definitions
-    └── index.ts
+├── app/
+│   ├── globals.css          # Global styles
+│   ├── layout.tsx           # Root layout
+│   └── page.tsx             # Main dashboard
+├── components/
+│   ├── ActiveHedges.tsx     # Active contract positions
+│   ├── BusinessSidebar.tsx  # Business profile sidebar
+│   ├── ExposureOverview.tsx # Risk exposure summary
+│   ├── Header.tsx           # Navigation header
+│   ├── InsuranceBundle.tsx  # Bundle configuration modal
+│   ├── NewsFeed.tsx         # Related news articles
+│   └── SituationCard.tsx    # Risk situation cards
+├── lib/
+│   ├── calculations.ts      # Financial calculations
+│   └── mockData.ts          # Demo data
+└── types/
+    └── index.ts             # TypeScript interfaces
 ```
 
 ## License
